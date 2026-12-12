@@ -5,16 +5,24 @@
   "scripts": {
     "dev": "astro dev --host",
     "build": "astro build",
+    "start": "node ./dist/server/entry.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^12.6.12",
+    "@astrojs/node": "^9.5.5",
     "astro": "^5.17.2",
     "cheerio": "^1.2.0"
   },
   "devDependencies": {
     "@types/node": "^24"
+  },
+  "overrides": {
+    "rollup": "4.62.0",
+    "unifont": "0.7.4"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "license": "MIT"
 }
